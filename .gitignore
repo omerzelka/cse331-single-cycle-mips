@@ -1,0 +1,7 @@
+build/
+work/
+.DS_Store
+transcript
+*.wlf
+*.vcd
+modelsim.ini
